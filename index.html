@@ -132,9 +132,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   <button class="role-btn" data-role="director" onclick="switchRole('director')">
     <div class="role-icon" style="background:var(--director)">D</div> Director / VP
   </button>
-  <button class="role-btn" data-role="denial" onclick="switchRole('denial')">
-    <div class="role-icon" style="background:var(--denial)">DM</div> Denial Management
-  </button>
 </div>
 
 <!-- ═══════════════════════════════════════════════════
@@ -144,11 +141,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 
   <div style="margin-bottom:24px;">
     <div style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:6px;">WPA AR Follow-up — Analytics Framework</div>
-    <div style="font-size:14px;color:var(--text2);">4 roles · 22 dashboard pages · 60+ metrics · 10 ML/AI signals · 5 SKUs</div>
+    <div style="font-size:14px;color:var(--text2);">3 roles · 18 dashboard pages · 60+ metrics · 10 ML/AI signals · 5 SKUs</div>
   </div>
 
   <!-- Role cards -->
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px;">
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:28px;">
     <div onclick="switchRole('collector')" style="cursor:pointer;background:var(--surface);border:1px solid var(--border);border-top:4px solid var(--collector);border-radius:10px;padding:18px;">
       <div style="font-size:13px;font-weight:700;color:var(--collector);margin-bottom:6px;">COLLECTOR</div>
       <div style="font-size:12px;color:var(--text2);margin-bottom:10px;">Individual AR follow-up specialist working daily queues</div>
@@ -163,11 +160,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
       <div style="font-size:13px;font-weight:700;color:var(--director);margin-bottom:6px;">DIRECTOR / VP</div>
       <div style="font-size:12px;color:var(--text2);margin-bottom:10px;">Revenue cycle leadership tracking financial and operational KPIs</div>
       <div style="font-size:11px;color:var(--text3);">6 pages &nbsp;·&nbsp; 24 metrics &nbsp;·&nbsp; 5 ML signals</div>
-    </div>
-    <div onclick="switchRole('denial')" style="cursor:pointer;background:var(--surface);border:1px solid var(--border);border-top:4px solid var(--denial);border-radius:10px;padding:18px;">
-      <div style="font-size:13px;font-weight:700;color:var(--denial);margin-bottom:6px;">DENIAL MANAGEMENT</div>
-      <div style="font-size:12px;color:var(--text2);margin-bottom:10px;">Specialist focused on denial patterns, appeals, and prevention</div>
-      <div style="font-size:11px;color:var(--text3);">4 pages &nbsp;·&nbsp; 20 metrics &nbsp;·&nbsp; 4 ML signals</div>
     </div>
   </div>
 
@@ -195,28 +187,27 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
         <th style="padding:10px 14px;text-align:center;font-weight:600;color:var(--collector);border-bottom:1px solid var(--border);">Collector</th>
         <th style="padding:10px 14px;text-align:center;font-weight:600;color:var(--supervisor);border-bottom:1px solid var(--border);">Supervisor</th>
         <th style="padding:10px 14px;text-align:center;font-weight:600;color:var(--director);border-bottom:1px solid var(--border);">Director</th>
-        <th style="padding:10px 14px;text-align:center;font-weight:600;color:var(--denial);border-bottom:1px solid var(--border);">Denial Mgmt</th>
       </tr></thead>
       <tbody>
         <tr style="border-bottom:1px solid var(--border);">
           <td style="padding:10px 14px;font-weight:500;">Performance Intelligence</td>
-          <td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td><td style="padding:10px 14px;text-align:center;">—</td>
+          <td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td>
         </tr>
         <tr style="border-bottom:1px solid var(--border);background:#FAFAFA;">
           <td style="padding:10px 14px;font-weight:500;">Quality Review</td>
-          <td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td><td style="padding:10px 14px;text-align:center;">Secondary</td>
+          <td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td>
         </tr>
         <tr style="border-bottom:1px solid var(--border);">
           <td style="padding:10px 14px;font-weight:500;">Staffing Recommender</td>
-          <td style="padding:10px 14px;text-align:center;">—</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">—</td>
+          <td style="padding:10px 14px;text-align:center;">—</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td>
         </tr>
         <tr style="border-bottom:1px solid var(--border);background:#FAFAFA;">
           <td style="padding:10px 14px;font-weight:500;">Throughput Intelligence</td>
-          <td style="padding:10px 14px;text-align:center;">Secondary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td><td style="padding:10px 14px;text-align:center;">Secondary</td>
+          <td style="padding:10px 14px;text-align:center;">Secondary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td>
         </tr>
         <tr>
           <td style="padding:10px 14px;font-weight:500;">Coaching Engine</td>
-          <td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td><td style="padding:10px 14px;text-align:center;">—</td>
+          <td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Primary</td><td style="padding:10px 14px;text-align:center;">Secondary</td>
         </tr>
       </tbody>
     </table>
@@ -814,116 +805,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
         <div class="page-card"><div class="page-card-title">Strategic insight cards</div><div class="page-card-desc">Grid of insight cards — each a large dollar value, title, ML tag, and the reasoning behind the signal.</div><div class="page-card-charts"><span class="chart-pill">Insight cards</span><span class="ml-pill">🤖 Signals</span></div></div>
         <div class="page-card"><div class="page-card-title">Combined impact summary</div><div class="page-card-desc">Table of the initiatives and their combined 12-month dollar impact, highlighted.</div><div class="page-card-charts"><span class="chart-pill">Data table</span></div></div>
         <div class="page-card"><div class="page-card-title">Signal generation explainer</div><div class="page-card-desc">How each signal is derived — cluster analysis, sustained-anomaly filters, and root-cause-to-process-gap mapping.</div><div class="page-card-charts"><span class="chart-pill">Methodology note</span><span class="ml-pill">🤖 Second-order</span></div></div>
-      </div></div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════════════
-     DENIAL MANAGEMENT ROLE
-═══════════════════════════════════════════════════ -->
-<div id="role-denial" class="role-panel">
-  <div class="sidebar">
-    <div class="sidebar-section">
-      <div class="sidebar-header">Denial Mgmt Pages</div>
-      <button class="page-btn active" onclick="switchPage('denial','dm1')"><div class="pg-dot" style="background:var(--denial)"></div>Denial Landscape <span class="ml-badge">ML</span></button>
-      <button class="page-btn" onclick="switchPage('denial','dm2')"><div class="pg-dot" style="background:var(--denial)"></div>Payer Scorecard <span class="ml-badge">ML</span></button>
-      <button class="page-btn" onclick="switchPage('denial','dm3')"><div class="pg-dot" style="background:var(--denial)"></div>Appeal Pipeline</button>
-      <button class="page-btn" onclick="switchPage('denial','dm4')"><div class="pg-dot" style="background:var(--denial)"></div>Prevention Opportunities <span class="ml-badge">ML</span></button>
-    </div>
-  </div>
-  <div class="content">
-    <div id="page-denial-dm1" class="sub-panel active">
-      <div class="page-header"><span class="role-tag" style="background:var(--denial)">DENIAL MANAGEMENT</span><div class="page-title">Denial Landscape</div><div class="page-sub">Full view of denial volume, dollar impact, CARC/RARC breakdown, and ML root cause classification.</div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">What are the top denial reasons by volume and dollar value — and how are they trending?</div><div class="question-meta">ML: Denial Root Cause Classifier auto-categorizes CARC/RARC into root cause buckets</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which denials are preventable vs. require appeal — where should I focus my energy?</div><div class="question-meta">ML: Preventability flag per denial — upstream fix vs. appeal pathway</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Is our overall denial rate improving or worsening — and what is driving the change?</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which service lines and financial classes have the worst denial rates?</div></div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Metrics tracked</div></div><div class="section-body"><div class="metrics-grid">
-        <div class="metric-card"><div class="metric-name">Denial rate</div><div class="metric-formula">Denied / submitted × 100</div><div class="metric-source">DMA 835</div></div>
-        <div class="metric-card"><div class="metric-name">Denial dollar volume</div><div class="metric-formula">Σ denied claim amounts</div><div class="metric-source">DMA 835</div></div>
-        <div class="metric-card"><div class="metric-name">ML root cause breakdown</div><div class="metric-formula">% by: eligibility / auth / coding / timely filing / med necessity / duplicate</div><div class="metric-ml">🤖 Denial classifier</div></div>
-        <div class="metric-card"><div class="metric-name">Preventable denial rate</div><div class="metric-formula">ML-flagged preventable / total</div><div class="metric-ml">🤖 Preventability model</div></div>
-        <div class="metric-card"><div class="metric-name">Preventable denial $ value</div><div class="metric-formula">Σ balance on preventable denials</div><div class="metric-ml">🤖 Revenue opportunity</div></div>
-        <div class="metric-card"><div class="metric-name">Top CARC codes</div><div class="metric-formula">Count + $ by CARC code</div><div class="metric-source">DMA 835 Adjustments</div></div>
-        <div class="metric-card"><div class="metric-name">Denial rate by payer</div><div class="metric-formula">Denied / submitted per payer</div></div>
-        <div class="metric-card"><div class="metric-name">Denial rate by service line</div><div class="metric-formula">Denied / submitted per rev code</div></div>
-        <div class="metric-card"><div class="metric-name">Denial prediction score</div><div class="metric-formula">ML: risk % before re-submission</div><div class="metric-ml">🤖 Denial prediction model</div></div>
-        <div class="metric-card"><div class="metric-name">Appeal volume</div><div class="metric-formula">Appeals filed this period</div></div>
-        <div class="metric-card"><div class="metric-name">Appeal success rate</div><div class="metric-formula">Won / total filed</div></div>
-        <div class="metric-card"><div class="metric-name">Avg appeal cycle time</div><div class="metric-formula">Days from filing to decision</div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Visualizations</div></div><div class="section-body"><div class="pages-grid">
-        <div class="page-card"><div class="page-card-title">Denial rate — 26-week trend</div><div class="page-card-desc">Denial rate over 26 weeks vs. the 8% target line, annotated for policy-change spikes.</div><div class="page-card-charts"><span class="chart-pill">Line chart</span></div></div>
-        <div class="page-card"><div class="page-card-title">Root cause breakdown</div><div class="page-card-desc">CARC/RARC mapped into ML root-cause buckets, sized by dollar value.</div><div class="page-card-charts"><span class="chart-pill">Doughnut chart</span><span class="ml-pill">🤖 Classifier</span></div></div>
-        <div class="page-card"><div class="page-card-title">Top CARC codes table</div><div class="page-card-desc">Code, description, root-cause badge, count, dollars, upstream-fix vs. appeal-path pill, and trend.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Root cause</span></div></div>
-        <div class="page-card"><div class="page-card-title">Denial rate by financial class</div><div class="page-card-desc">Denial rate per financial class (commercial, Medicare, Medicaid).</div><div class="page-card-charts"><span class="chart-pill">Bar chart</span></div></div>
-      </div></div></div>
-    </div>
-    <div id="page-denial-dm2" class="sub-panel">
-      <div class="page-header"><span class="role-tag" style="background:var(--denial)">DENIAL MANAGEMENT</span><div class="page-title">Payer Scorecard</div><div class="page-sub">Per-payer denial rate, payment timing, anomaly signals, and CARC code profile.</div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which payers are the worst on denial rate, reimbursement rate, and payment timing — and are they getting worse?</div><div class="question-meta">ML: Payer Behavior Anomaly Detection — flags payers deviating from their own 90-day baseline</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">What are the most common CARC codes for each payer and do they suggest a systemic issue?</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which payers have the best appeal success rate — where should I focus appeal resources?</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which payers should be escalated for contract renegotiation?</div></div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Metrics tracked</div></div><div class="section-body"><div class="metrics-grid">
-        <div class="metric-card"><div class="metric-name">Denial rate by payer</div><div class="metric-formula">Denied / submitted per payer (red if &gt;14%)</div><div class="metric-source">DMA 835</div></div>
-        <div class="metric-card"><div class="metric-name">Payment timing (pay days)</div><div class="metric-formula">Avg days remit − submit per payer</div><div class="metric-source">DMA 835</div></div>
-        <div class="metric-card"><div class="metric-name">Appeal win rate</div><div class="metric-formula">Won / filed per payer</div></div>
-        <div class="metric-card"><div class="metric-name">Top CARCs per payer</div><div class="metric-formula">Up to 3 most common CARC codes × count</div><div class="metric-source">DMA 835 Adjustments</div></div>
-        <div class="metric-card"><div class="metric-name">AR balance by payer</div><div class="metric-formula">Σ open balance per payer</div><div class="metric-source">RMA</div></div>
-        <div class="metric-card"><div class="metric-name">Payer anomaly signal</div><div class="metric-formula">Deviation vs. own 90-day baseline (High/Amber)</div><div class="metric-ml">🤖 Payer Behavior Anomaly</div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Visualizations</div></div><div class="section-body"><div class="pages-grid">
-        <div class="page-card"><div class="page-card-title">Payer scorecard</div><div class="page-card-desc">Per-payer denial %, pay days, appeal win %, top CARCs, AR balance, and an anomaly-signal pill.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Anomaly</span></div></div>
-        <div class="page-card"><div class="page-card-title">Weekly denial-rate trend</div><div class="page-card-desc">Selectable payer — weekly denial rate vs. 90-day rolling baseline; border turns red on anomaly.</div><div class="page-card-charts"><span class="chart-pill">Line chart</span><span class="chart-pill">Payer selector</span></div></div>
-        <div class="page-card"><div class="page-card-title">Signal alerts</div><div class="page-card-desc">Molina CARC-shift (red), MA-UHC adjudication drift (amber), and best-appeal-payers (blue) callouts.</div><div class="page-card-charts"><span class="chart-pill">Alert list</span><span class="ml-pill">🤖 Anomaly</span></div></div>
-      </div></div></div>
-    </div>
-    <div id="page-denial-dm3" class="sub-panel">
-      <div class="page-header"><span class="role-tag" style="background:var(--denial)">DENIAL MANAGEMENT</span><div class="page-title">Appeal Pipeline</div><div class="page-sub">Active appeals by status, age, expected resolution, and win/loss tracking by denial type and payer.</div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">How many appeals are in-flight, what is their total dollar value, and where are they in the process?</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which appeal types and payers have the highest success rate — so I can prioritize where to invest effort?</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which appeals are at risk of aging out or missing the filing deadline?</div></div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Metrics tracked</div></div><div class="section-body"><div class="metrics-grid">
-        <div class="metric-card"><div class="metric-name">Appeals in flight</div><div class="metric-formula">Count of active appeals + total $ value</div><div class="metric-source">DMA + WPA</div></div>
-        <div class="metric-card"><div class="metric-name">At deadline risk</div><div class="metric-formula">Appeals with deadline ≤10 days</div><div class="metric-ml">🤖 Deadline risk</div></div>
-        <div class="metric-card"><div class="metric-name">Avg cycle time</div><div class="metric-formula">Days from filing to decision</div></div>
-        <div class="metric-card"><div class="metric-name">Appeal success rate</div><div class="metric-formula">Won / filed · benchmark 60–70%</div></div>
-        <div class="metric-card"><div class="metric-name">Filed this month</div><div class="metric-formula">Appeal volume + trend vs. prior month</div></div>
-        <div class="metric-card"><div class="metric-name">Expected win %</div><div class="metric-formula">ML: per-appeal predicted win probability</div><div class="metric-ml">🤖 Win predictor</div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Visualizations</div></div><div class="section-body"><div class="pages-grid">
-        <div class="page-card"><div class="page-card-title">Pipeline by stage</div><div class="page-card-desc">Count of appeals in each pipeline stage.</div><div class="page-card-charts"><span class="chart-pill">Bar chart</span></div></div>
-        <div class="page-card"><div class="page-card-title">Win rate by payer</div><div class="page-card-desc">Appeal success rate per payer, sorted descending.</div><div class="page-card-charts"><span class="chart-pill">Bar chart</span></div></div>
-        <div class="page-card"><div class="page-card-title">Win rate by denial type</div><div class="page-card-desc">Appeal success rate per denial type, ranked — where to invest effort.</div><div class="page-card-charts"><span class="chart-pill">Bar chart</span></div></div>
-        <div class="page-card"><div class="page-card-title">Active appeals table</div><div class="page-card-desc">Account, payer, CARC, root cause, value, stage, days open, deadline (red if ≤10 days), and ML expected win %.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Win + deadline</span></div></div>
-      </div></div></div>
-    </div>
-    <div id="page-denial-dm4" class="sub-panel">
-      <div class="page-header"><span class="role-tag" style="background:var(--denial)">DENIAL MANAGEMENT</span><div class="page-title">Prevention Opportunities</div><div class="page-sub">ML-driven analysis of which denials could have been avoided and what upstream changes would prevent recurrence.</div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">What is the total revenue opportunity if we eliminated our preventable denials this year?</div><div class="question-meta">ML: Σ preventable denial $ value × historical appeal success rate for that denial type</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">What are the top 5 process changes that would have the biggest impact on denial prevention?</div><div class="question-meta">ML: Root cause breakdown → process gap mapping (eligibility verification, auth workflow, coder feedback loop, etc.)</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Which claims are predicted to be denied before they go out — so I can intervene before submission?</div><div class="question-meta">ML: Denial Prediction Score on queued claims — flag high-risk before submission</div></div></div>
-        <div class="question-item" style="border-color:var(--denial)"><div class="question-icon">❓</div><div><div class="question-text">Are there patterns in denied claims that suggest a payer policy change I need to communicate back to operations?</div><div class="question-meta">ML: Denial cluster analysis — sudden shift in CARC code distribution = potential policy change signal</div></div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Metrics tracked</div></div><div class="section-body"><div class="metrics-grid">
-        <div class="metric-card"><div class="metric-name">Annualized prevention opportunity</div><div class="metric-formula">ML: preventable $ × appeal-success rate × annual volume</div><div class="metric-ml">🤖 Opportunity model</div></div>
-        <div class="metric-card"><div class="metric-name">Open preventable $</div><div class="metric-formula">Σ balance on preventable denials + % of denied balance</div><div class="metric-ml">🤖 Preventability</div></div>
-        <div class="metric-card"><div class="metric-name">Claims flagged pre-submission</div><div class="metric-formula">Queued claims with high Denial Prediction Score</div><div class="metric-ml">🤖 Denial Prediction Score</div></div>
-        <div class="metric-card"><div class="metric-name">Policy-change signals</div><div class="metric-formula">Active CARC-cluster shift detections</div><div class="metric-ml">🤖 Cluster analysis</div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Visualizations</div></div><div class="section-body"><div class="pages-grid">
-        <div class="page-card"><div class="page-card-title">Cluster analysis alert</div><div class="page-card-desc">Plain-language payer-policy-change signal from the CARC cluster model.</div><div class="page-card-charts"><span class="chart-pill">Alert panel</span><span class="ml-pill">🤖 Cluster</span></div></div>
-        <div class="page-card"><div class="page-card-title">Top 5 process changes</div><div class="page-card-desc">Upstream fixes ranked by prevention impact — root cause, est. annual impact $, and an impact progress bar.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Root-cause → gap</span></div></div>
-        <div class="page-card"><div class="page-card-title">Intercept before submission</div><div class="page-card-desc">Queued claims with denial risk % (red if &gt;75%), service + CARC context, and a suggested fix.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Prediction Score</span></div></div>
       </div></div></div>
     </div>
   </div>
