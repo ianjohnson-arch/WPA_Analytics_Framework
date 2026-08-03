@@ -154,12 +154,12 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <div onclick="switchRole('supervisor')" style="cursor:pointer;background:var(--surface);border:1px solid var(--border);border-top:4px solid var(--supervisor);border-radius:10px;padding:18px;">
       <div style="font-size:13px;font-weight:700;color:var(--supervisor);margin-bottom:6px;">SUPERVISOR / MANAGER</div>
       <div style="font-size:12px;color:var(--text2);margin-bottom:10px;">Team lead managing performance, workflow, and coaching</div>
-      <div style="font-size:11px;color:var(--text3);">7 pages &nbsp;·&nbsp; 28 metrics &nbsp;·&nbsp; 7 ML signals</div>
+      <div style="font-size:11px;color:var(--text3);">6 pages &nbsp;·&nbsp; 25 metrics &nbsp;·&nbsp; 7 ML signals</div>
     </div>
     <div onclick="switchRole('director')" style="cursor:pointer;background:var(--surface);border:1px solid var(--border);border-top:4px solid var(--director);border-radius:10px;padding:18px;">
       <div style="font-size:13px;font-weight:700;color:var(--director);margin-bottom:6px;">DIRECTOR / VP</div>
       <div style="font-size:12px;color:var(--text2);margin-bottom:10px;">Revenue cycle leadership tracking financial and operational KPIs</div>
-      <div style="font-size:11px;color:var(--text3);">6 pages &nbsp;·&nbsp; 24 metrics &nbsp;·&nbsp; 5 ML signals</div>
+      <div style="font-size:11px;color:var(--text3);">7 pages &nbsp;·&nbsp; 28 metrics &nbsp;·&nbsp; 6 ML signals</div>
     </div>
   </div>
 
@@ -444,7 +444,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
       <button class="page-btn active" onclick="switchPage('supervisor','s1')"><div class="pg-dot" style="background:var(--supervisor)"></div>Team Command Center</button>
       <button class="page-btn" onclick="switchPage('supervisor','s2')"><div class="pg-dot" style="background:var(--supervisor)"></div>Collector Deep Dive</button>
       <button class="page-btn" onclick="switchPage('supervisor','s3')"><div class="pg-dot" style="background:var(--supervisor)"></div>Workflow & Throughput <span class="ml-badge">ML</span></button>
-      <button class="page-btn" onclick="switchPage('supervisor','s4')"><div class="pg-dot" style="background:var(--supervisor)"></div>Denial Management</button>
       <button class="page-btn" onclick="switchPage('supervisor','s5')"><div class="pg-dot" style="background:var(--supervisor)"></div>Staffing & Capacity <span class="ml-badge">ML</span></button>
       <button class="page-btn" onclick="switchPage('supervisor','s6')"><div class="pg-dot" style="background:var(--supervisor)"></div>Coaching Command <span class="ml-badge">ML</span></button>
       <button class="page-btn" onclick="switchPage('supervisor','s7')"><div class="pg-dot" style="background:var(--supervisor)"></div>Payer Intelligence <span class="ml-badge">ML</span></button>
@@ -566,26 +565,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
         <div class="page-card"><div class="page-card-title">Segment bottleneck view</div><div class="page-card-desc">Per-segment active count, weighted units, balance, stall rate, avg DTC, and a bottleneck/watch/flowing status pill.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Concentration alert</span></div></div>
       </div></div></div>
     </div>
-    <div id="page-supervisor-s4" class="sub-panel">
-      <div class="page-header"><span class="role-tag" style="background:var(--supervisor)">SUPERVISOR</span><div class="page-title">Denial Management</div><div class="page-sub">Denial landscape, root cause breakdown, appeal pipeline, and ML-driven prevention opportunities.</div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
-        <div class="question-item" style="border-color:var(--supervisor)"><div class="question-icon">❓</div><div><div class="question-text">What is driving our denial rate and which root causes are growing?</div><div class="question-meta">ML: Denial Root Cause Classifier auto-categorizes all denials</div></div></div>
-        <div class="question-item" style="border-color:var(--supervisor)"><div class="question-icon">❓</div><div><div class="question-text">Which denials are worth appealing vs. which should be fixed upstream?</div><div class="question-meta">ML: Preventability flag + expected appeal recovery value</div></div></div>
-        <div class="question-item" style="border-color:var(--supervisor)"><div class="question-icon">❓</div><div><div class="question-text">Which payers are becoming more aggressive — denial rate anomalies vs. baseline?</div><div class="question-meta">ML: Payer Behavior Anomaly Detection</div></div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Metrics tracked</div></div><div class="section-body"><div class="metrics-grid">
-        <div class="metric-card"><div class="metric-name">Denial rate</div><div class="metric-formula">Denied / submitted · trend vs. target 8% / benchmark &lt;10%</div><div class="metric-source">DMA 835</div></div>
-        <div class="metric-card"><div class="metric-name">Open denial dollars</div><div class="metric-formula">Σ balance on open denials + account count</div><div class="metric-source">DMA 835</div></div>
-        <div class="metric-card"><div class="metric-name">Preventable share</div><div class="metric-formula">ML-flagged preventable / total denials</div><div class="metric-ml">🤖 Preventability flag</div></div>
-        <div class="metric-card"><div class="metric-name">Payer anomalies active</div><div class="metric-formula">Payers outside their own 90-day baseline</div><div class="metric-ml">🤖 Payer Behavior Anomaly</div></div>
-      </div></div></div>
-      <div class="section"><div class="section-head"><div class="section-head-title">Visualizations</div></div><div class="section-body"><div class="pages-grid">
-        <div class="page-card"><div class="page-card-title">Denial rate — 26-week trend</div><div class="page-card-desc">Actual denial rate vs. 8% target line, annotated for payer policy shifts (e.g. Molina CO-197, Jun 3).</div><div class="page-card-charts"><span class="chart-pill">Line chart</span></div></div>
-        <div class="page-card"><div class="page-card-title">Root cause breakdown</div><div class="page-card-desc">Denial dollars by ML-classified root cause category.</div><div class="page-card-charts"><span class="chart-pill">Doughnut chart</span><span class="ml-pill">🤖 Root Cause Classifier</span></div></div>
-        <div class="page-card"><div class="page-card-title">Appeal vs. upstream split</div><div class="page-card-desc">Per root cause, the preventable (upstream fix) vs. appeal-pathway share as a 100% stacked bar.</div><div class="page-card-charts"><span class="chart-pill">Stacked bar</span><span class="ml-pill">🤖 Preventability</span></div></div>
-        <div class="page-card"><div class="page-card-title">Active payer anomalies</div><div class="page-card-desc">Alert panel per anomalous payer — since-date, description, and link to Payer Intelligence.</div><div class="page-card-charts"><span class="chart-pill">Alert list</span><span class="ml-pill">🤖 Anomaly</span></div></div>
-      </div></div></div>
-    </div>
     <div id="page-supervisor-s5" class="sub-panel">
       <div class="page-header"><span class="role-tag" style="background:var(--supervisor)">SUPERVISOR</span><div class="page-title">Staffing & Capacity</div><div class="page-sub">Current FTE vs. ML-recommended FTE, workload balance, 90-day demand forecast, and business case builder.</div></div>
       <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
@@ -662,7 +641,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   <div class="sidebar">
     <div class="sidebar-section">
       <div class="sidebar-header">Director / VP Pages</div>
-      <button class="page-btn active" onclick="switchPage('director','d1')"><div class="pg-dot" style="background:var(--director)"></div>Executive Summary</button>
+      <button class="page-btn active" onclick="switchPage('director','d0')"><div class="pg-dot" style="background:var(--director)"></div><span style="white-space:nowrap">Automation Opportunity</span> <span class="ml-badge">NEW</span></button>
+      <button class="page-btn" onclick="switchPage('director','d1')"><div class="pg-dot" style="background:var(--director)"></div>Executive Summary</button>
       <button class="page-btn" onclick="switchPage('director','d2')"><div class="pg-dot" style="background:var(--director)"></div>Financial Performance</button>
       <button class="page-btn" onclick="switchPage('director','d3')"><div class="pg-dot" style="background:var(--director)"></div>Operational Intelligence <span class="ml-badge">ML</span></button>
       <button class="page-btn" onclick="switchPage('director','d4')"><div class="pg-dot" style="background:var(--director)"></div>Benchmarking</button>
@@ -671,7 +651,35 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     </div>
   </div>
   <div class="content">
-    <div id="page-director-d1" class="sub-panel active">
+    <div id="page-director-d0" class="sub-panel active">
+      <div class="page-header"><span class="role-tag" style="background:var(--director)">DIRECTOR / VP</span><div class="page-title">Automation Opportunity</div><div class="page-sub">Manual work today vs. what bots could take on — capacity, timeliness, and outcome upside. FLO automation is a future capability; projected figures are modeled estimates.</div></div>
+      <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
+        <div class="question-item" style="border-color:var(--director)"><div class="question-icon">❓</div><div><div class="question-text">How much of the follow-up work my team does manually today could a bot actually do?</div><div class="question-meta">Touch-level work-type classification × per-type automation ceiling (Gate 8 §7.1)</div></div></div>
+        <div class="question-item" style="border-color:var(--director)"><div class="question-icon">❓</div><div><div class="question-text">If we automated it, how much staff capacity and money would that free?</div><div class="question-meta">Hours reclaimed → FTE freed → cost freed + collections lift (Gate 8 §7.4)</div></div></div>
+        <div class="question-item" style="border-color:var(--director)"><div class="question-icon">❓</div><div><div class="question-text">Where should we start, and what stays human no matter what?</div><div class="question-meta">Ceilings by work type; appeals, complex/clinical denials, and negotiation are retained as human work</div></div></div>
+        <div class="question-item" style="border-color:var(--director)"><div class="question-icon">❓</div><div><div class="question-text">We already run some bots — what is the incremental gain, not the total?</div><div class="question-meta">Today vs. At-scenario vs. Lift; only incremental lift drives impact (Gate 8 §7.3)</div></div></div>
+      </div></div></div>
+      <div class="section"><div class="section-head"><div class="section-head-title">Metrics tracked</div></div><div class="section-body"><div class="metrics-grid">
+        <div class="metric-card"><div class="metric-name">Automatable share (ceiling)</div><div class="metric-formula">Σ (touches by work type × automation ceiling) / total touches</div><div class="metric-ml">🤖 Work-type model</div></div>
+        <div class="metric-card"><div class="metric-name">FTE capacity freed</div><div class="metric-formula">Hours reclaimed / yr ÷ 1,800 productive hrs per FTE</div><div class="metric-ml">🤖 Estimate</div></div>
+        <div class="metric-card"><div class="metric-name">Hours reclaimed / yr</div><div class="metric-formula">Incremental automated touches × 4.5 min per touch</div><div class="metric-ml">🤖 Estimate</div></div>
+        <div class="metric-card"><div class="metric-name">Projected annual value</div><div class="metric-formula">Cost freed + collections lift from redeployed capacity (60%)</div><div class="metric-ml">🤖 Estimate</div></div>
+        <div class="metric-card"><div class="metric-name">Cycle-time reduction</div><div class="metric-formula">Δ days follow-up start → resolution at selected scenario</div><div class="metric-ml">🤖 Estimate</div></div>
+        <div class="metric-card"><div class="metric-name">Touchless resolution rate</div><div class="metric-formula">Resolutions with zero human touches / total — 0% today</div><div class="metric-source">Touch log</div></div>
+        <div class="metric-card"><div class="metric-name">Touches / accounts per FTE per day</div><div class="metric-formula">Current vs. projected effective capacity</div><div class="metric-source">Touch log</div></div>
+      </div></div></div>
+      <div class="section"><div class="section-head"><div class="section-head-title">Visualizations</div></div><div class="section-body"><div class="pages-grid">
+        <div class="page-card"><div class="page-card-num">HERO</div><div class="page-card-title">Big picture — current state vs. opportunity</div><div class="page-card-desc">Side-by-side panels: today's fully manual state (annual touch volume, touches per account, days to resolve) against the opportunity at the selected scenario, with an ML-synthesized narrative naming where to start.</div><div class="page-card-charts"><span class="chart-pill">Split panel</span><span class="ml-pill">🤖 Narrative</span></div></div>
+        <div class="page-card"><div class="page-card-num">KPI</div><div class="page-card-title">Impact tiles</div><div class="page-card-desc">Automatable share, FTE capacity freed, hours reclaimed per year, projected annual value, and cycle-time reduction — each labeled as an estimate.</div><div class="page-card-charts"><span class="chart-pill">KPI row</span><span class="ml-pill">🤖 Estimates</span></div></div>
+        <div class="page-card"><div class="page-card-num">CONTROLS</div><div class="page-card-title">Scenario controls</div><div class="page-card-desc">Per-work-type toggles (automate in chunks, not all at once), an automation maturity slider, phase presets (Quick wins / All automatable / Clear), and an existing-bot demo toggle.</div><div class="page-card-charts"><span class="chart-pill">Toggles + slider</span></div></div>
+        <div class="page-card"><div class="page-card-title">Automatable work by type</div><div class="page-card-desc">Per work type: manual volume in touches and hours, automation ceiling, share automated today, share at scenario, and incremental lift. Each row independently toggleable.</div><div class="page-card-charts"><span class="chart-pill">Data table</span><span class="ml-pill">🤖 Classification</span></div></div>
+        <div class="page-card"><div class="page-card-title">Manual vs. automatable — where the work is</div><div class="page-card-desc">Single stacked bar splitting bot-eligible work from work that stays human (appeals, complex/clinical denials, negotiation).</div><div class="page-card-charts"><span class="chart-pill">Stacked bar</span></div></div>
+        <div class="page-card"><div class="page-card-title">Throughput per FTE — effective capacity</div><div class="page-card-desc">Touches per FTE per day and accounts worked per FTE per day, current vs. projected, with the effective capacity multiple.</div><div class="page-card-charts"><span class="chart-pill">Comparison table</span></div></div>
+        <div class="page-card"><div class="page-card-title">Efficiency &amp; timeliness — before / after</div><div class="page-card-desc">First-pass resolution rate, days to cash, and touchless resolution rate, current vs. projected at the selected scenario.</div><div class="page-card-charts"><span class="chart-pill">Comparison table</span></div></div>
+        <div class="page-card"><div class="page-card-title">Automation adoption — today vs opportunity</div><div class="page-card-desc">What is automated today (0% for FLO work) against what is reachable with the enabled work types; touchless nests inside auto-routing.</div><div class="page-card-charts"><span class="chart-pill">Nested bar</span></div></div>
+      </div></div></div>
+    </div>
+    <div id="page-director-d1" class="sub-panel">
       <div class="page-header"><span class="role-tag" style="background:var(--director)">DIRECTOR / VP</span><div class="page-title">Executive Summary</div><div class="page-sub">One page, everything that matters. Period performance vs. target, trend, anomalies, and forward-looking ML signals.</div></div>
       <div class="section"><div class="section-head"><div class="section-head-title">Questions this page answers</div></div><div class="section-body"><div class="question-list">
         <div class="question-item" style="border-color:var(--director)"><div class="question-icon">❓</div><div><div class="question-text">Are we hitting our financial targets this period — revenue collected, collection rate, days in AR?</div></div></div>
